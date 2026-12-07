@@ -11,8 +11,9 @@ One folder per acquirer. Each holds the complete set a merchant on that
 acquirer must show, so an auditor (and the SDK) look in exactly one place:
 
 ```
-acquirers/altapay/   AltaPay + Banca Intesa set   — README lists the source instruction, marks, links
-acquirers/otp/       OTP banka set                — same, plus the bank-supplied pack under source/
+acquirers/altapay/    AltaPay + Banca Intesa set  — README lists the source instruction, marks, links
+acquirers/otp/        OTP banka set               — same, plus the bank-supplied pack under source/
+acquirers/raiffeisen/ Raiffeisen banka set        — same; bank mark vectorised from the landing page, bank PNGs under source/
 polako/              Polako Finance attribution mark
 svg/, png/           LEGACY flat layout — frozen, do not add to it
 ```
